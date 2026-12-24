@@ -13,6 +13,12 @@
 
 A tower defense made inside Gothic II: Night of the Raven, with its characters, weapons, magic and monsters. It has its own map, music, menu and ending. It starts as a separate game in the launcher and does not touch your campaign.
 
+### Classic or modern graphics: you choose
+
+- **Classic:** just this mod. The original look, good for older PCs.
+- **Modern:** subscribe to [Tower Defense: Graphics](https://steamcommunity.com/sharedfiles/filedetails/?id=3861936370) too and enable it in the launcher. It adds modern shadows, lights and anti-aliasing, and FSR for more FPS. Press F11 in the game for its settings.
+- Turn it on or off in the launcher whenever you like. Keep only one D3D11 renderer enabled at a time.
+
 ### How it plays
 
 - You are an immortal spirit. You give the orders, and you can take control of any fighter on the path.
@@ -64,7 +70,6 @@ Warrior leaders also choose between one-handed and two-handed, and between bow a
 
 - In the video options: rain on or off, amount of grass, and an FPS counter.
 - 137 textures upscaled to as much as 2K.
-- Runs with the classic graphics, for older PCs, or with a D3D11 renderer from the Workshop enabled in the launcher.
 - **12 languages:** English, Spanish, German, French, Italian, Polish, Czech, Hungarian, Romanian, Russian, Ukrainian and Simplified Chinese (menus in English). New texts have no voices.
 
 ### Before you start
@@ -90,6 +95,12 @@ It holds the source, not a ready-to-play package: scripts, map, pictures, transl
 **Elige facción, contrata tropas y mantén vivo a tu líder durante ocho oleadas de orcos.**
 
 Una defensa de torres hecha dentro de Gothic II: La Noche del Cuervo, con sus personajes, armas, magia y monstruos. Tiene mapa, música, menú y final propios. Se abre como un juego aparte en el launcher y no toca tu campaña.
+
+### Gráficos clásicos o modernos: tú eliges
+
+- **Clásicos:** solo este mod. El aspecto original, bueno para PC modestos.
+- **Modernos:** suscríbete también a [Tower Defense: Graphics](https://steamcommunity.com/sharedfiles/filedetails/?id=3861936370) y actívalo en el launcher. Añade sombras, luces y antialias modernos, y FSR para ganar FPS. Con F11, dentro del juego, se abren sus ajustes.
+- Actívalo o desactívalo en el launcher cuando quieras. Ten activado solo un renderizador D3D11 a la vez.
 
 ### Cómo se juega
 
@@ -142,7 +153,6 @@ Los líderes guerreros eligen además entre una o dos manos, y entre arco o ball
 
 - En las opciones de visualización: lluvia, cantidad de hierba y contador de FPS.
 - 137 texturas ampliadas, hasta 2K.
-- Funciona con los gráficos clásicos, para PC modestos, o con un renderizador D3D11 del Workshop activado en el launcher.
 - **12 idiomas:** español, inglés, alemán, francés, italiano, polaco, checo, húngaro, rumano, ruso, ucraniano y chino simplificado (con los menús en inglés). Los textos nuevos van sin voz.
 
 ### Antes de empezar

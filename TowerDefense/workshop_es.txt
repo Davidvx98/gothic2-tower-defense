@@ -2,6 +2,13 @@
 
 Una defensa de torres hecha dentro de Gothic II: La Noche del Cuervo, con sus personajes, armas, magia y monstruos. Tiene mapa, música, menú y final propios. Se abre como un juego aparte en el launcher y no toca tu campaña.
 
+[h1]Gráficos clásicos o modernos: tú eliges[/h1]
+[list]
+[*][b]Clásicos:[/b] solo este mod. El aspecto original, bueno para PC modestos.
+[*][b]Modernos:[/b] suscríbete también a [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3861936370]Tower Defense: Graphics[/url] y actívalo en el launcher. Añade sombras, luces y antialias modernos, y FSR para ganar FPS. Con F11, dentro del juego, se abren sus ajustes.
+[*]Actívalo o desactívalo en el launcher cuando quieras. Ten activado solo un renderizador D3D11 a la vez.
+[/list]
+
 [h1]Cómo se juega[/h1]
 [list]
 [*]Eres un espectro inmortal. Das las órdenes y puedes tomar el control de cualquier luchador del camino.
@@ -55,7 +62,6 @@ Los líderes guerreros eligen además entre una o dos manos, y entre arco o ball
 [list]
 [*]En las opciones de visualización: lluvia, cantidad de hierba y contador de FPS.
 [*]137 texturas ampliadas, hasta 2K.
-[*]Funciona con los gráficos clásicos, para PC modestos, o con un renderizador D3D11 del Workshop activado en el launcher.
 [*][b]12 idiomas:[/b] español, inglés, alemán, francés, italiano, polaco, checo, húngaro, rumano, ruso, ucraniano y chino simplificado (con los menús en inglés). Los textos nuevos van sin voz.
 [/list]
 

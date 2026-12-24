@@ -2,6 +2,13 @@
 
 A tower defense made inside Gothic II: Night of the Raven, with its characters, weapons, magic and monsters. It has its own map, music, menu and ending. It starts as a separate game in the launcher and does not touch your campaign.
 
+[h1]Classic or modern graphics: you choose[/h1]
+[list]
+[*][b]Classic:[/b] just this mod. The original look, good for older PCs.
+[*][b]Modern:[/b] subscribe to [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3861936370]Tower Defense: Graphics[/url] too and enable it in the launcher. It adds modern shadows, lights and anti-aliasing, and FSR for more FPS. Press F11 in the game for its settings.
+[*]Turn it on or off in the launcher whenever you like. Keep only one D3D11 renderer enabled at a time.
+[/list]
+
 [h1]How it plays[/h1]
 [list]
 [*]You are an immortal spirit. You give the orders, and you can take control of any fighter on the path.
@@ -55,7 +62,6 @@ Warrior leaders also choose between one-handed and two-handed, and between bow a
 [list]
 [*]In the video options: rain on or off, amount of grass, and an FPS counter.
 [*]137 textures upscaled to as much as 2K.
-[*]Runs with the classic graphics, for older PCs, or with a D3D11 renderer from the Workshop enabled in the launcher.
 [*][b]12 languages:[/b] English, Spanish, German, French, Italian, Polish, Czech, Hungarian, Romanian, Russian, Ukrainian and Simplified Chinese (menus in English). New texts have no voices.
 [/list]
 
