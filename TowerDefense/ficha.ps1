@@ -1,7 +1,8 @@
 # Cambia la ficha del mod en el Workshop (el programa de Steam no sabe hacerlo). Con Steam abierto:
 #   C:\Windows\SysWOW64\WindowsPowerShell\v1.0\powershell.exe -ExecutionPolicy Bypass -File ficha.ps1 <numero> [lo que se quiera cambiar]
 #   -Ver 0            0 publico, 1 amigos, 2 oculto
-#   -Textos workshop  las descripciones: workshop_en.txt para todos y workshop_es.txt para quien tenga Steam en espanol
+#   -Textos workshop  las descripciones: workshop_en.txt y workshop_es.txt. Si hay un workshop_fin.txt van las dos juntas, primero en ingles,
+#                     para todo el mundo; si no, la segunda solo la ve quien tenga Steam en espanol
 #   -Galeria galeria  las imagenes de esa carpeta, en 16:9, en lugar de las que haya (la portada cuadrada la pone el uploader)
 #   -Requisito 123    ese otro mod pasa a hacer falta para jugar a este
 # Sin nada, solo ensena lo que hay. Es la via oficial, la API de Steamworks, con la steam_api.dll de 32 bits que trae el juego.
@@ -87,6 +88,11 @@ public static class Taller {
 [Console]::OutputEncoding = New-Object Text.UTF8Encoding $false
 $titulos = @{ workshop = 'Tower Defense: Protect your Leader'; workshop_graficos = 'Tower Defense: Graphics (GD3D11 17.9.7 + FSR)' }
 $t = @(); $f = @()
-if ($Textos) { foreach ($i in 'english:en', 'spanish:es', 'latam:es') { $a, $b = $i -split ':'; $t += $a, ([IO.File]::ReadAllText("$PSScriptRoot\${Textos}_$b.txt", [Text.Encoding]::UTF8) -replace "`r", '').Trim() } }
+function Leer-Texto($x) { ([IO.File]::ReadAllText("$PSScriptRoot\${Textos}_$x.txt", [Text.Encoding]::UTF8) -replace "`r", '').Trim() }
+if ($Textos) {
+  $en = Leer-Texto en; $es = Leer-Texto es
+  if (Test-Path "$PSScriptRoot\${Textos}_fin.txt") { $en = $es = "[h1]English[/h1]`n$en`n`n[h1]Espa$([char]0xF1)ol[/h1]`n$es`n`n$(Leer-Texto fin)" }
+  $t = 'english', $en, 'spanish', $es, 'latam', $es
+}
 if ($Galeria) { $f = Get-ChildItem "$PSScriptRoot\$Galeria" -Filter *.jpg | Sort-Object Name | ForEach-Object FullName }
 [Taller]::Hacer($Numero, $Ver, [string]$titulos[$Textos], [string[]]$t, [string[]]$f, $Requisito)

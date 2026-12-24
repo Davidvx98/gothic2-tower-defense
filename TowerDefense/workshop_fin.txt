@@ -1,0 +1,5 @@
+[h1]Credits / Créditos[/h1]
+Creator / Creador: David Poza Salgado. Co-authors / Coautores: Claude, Codex. Made with the help of AI / Hecho con ayuda de IA.
+Gothic II, credits ship and music / barco y música de los créditos: Piranha Bytes. Fonts / Letras: Lato, Noto Sans SC. Upscaling / Ampliación: Real-ESRGAN.
+Guide and source / Guía y código: https://github.com/Davidvx98/gothic2-tower-defense
+Free, unofficial / Gratuito, no oficial.

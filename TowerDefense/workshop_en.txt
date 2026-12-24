@@ -1,83 +1,41 @@
-[b]Pick a faction, hire your troops and keep your leader alive through eight waves of orcs.[/b]
+[b]Pick a faction, hire your troops and keep your leader alive through eight waves of orcs.[/b] A tower defense inside Gothic II: Night of the Raven, with its own map, music, menu and ending. It is a separate game in the launcher and does not touch your campaign.
 
-A tower defense made inside Gothic II: Night of the Raven, with its characters, weapons, magic and monsters. It has its own map, music, menu and ending. It starts as a separate game in the launcher and does not touch your campaign.
-
-[h1]Classic or modern graphics: you choose[/h1]
+[h2]How it plays[/h2]
 [list]
-[*]This mod requires [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3861936370]Tower Defense: Graphics[/url]. The launcher offers to subscribe you to it. Keep both enabled.
-[*]In the game, go to the video options and set [b]Graphics[/b] to [b]modern[/b] or [b]classic[/b]. The change applies the next time you start the game.
-[*][b]Modern:[/b] shadows, lights, anti-aliasing, and FSR for more FPS. Press F11 for its settings.
-[*][b]Classic:[/b] the original look, good for older PCs. If the modern graphics do not start on yours, hold SHIFT while the game starts to open it in classic.
-[/list]
-
-[h1]How it plays[/h1]
-[list]
-[*]You are an immortal spirit. You give the orders, and you can take control of any fighter on the path.
-[*][b]Two areas:[/b] your base, for buying and upgrading, and the battlefield, with a winding path, 12 towers and the orc cave. The Travel Rune in your inventory takes you from one to the other.
-[*][b]On the path:[/b] melee fighters and creatures. [b]On the towers:[/b] archers, crossbowmen and mages.
-[*]Fallen troops come back for free when the wave ends. Your leader does not: if he falls, you lose.
-[*]Ready early? Tell the Master Builder to bring on the next wave.
+[*]You are an immortal spirit: you give the orders and can take control of any fighter on the path.
+[*][b]Two areas:[/b] your base, to buy and upgrade, and the battlefield, with a winding path, 12 towers and the orc cave. The Travel Rune takes you from one to the other.
+[*][b]Path:[/b] melee fighters and creatures. [b]Towers:[/b] archers, crossbowmen and mages.
+[*]Fallen troops return for free after each wave. If your leader falls, you lose.
 [*][b]The duel:[/b] the last orc of every wave is its chief. If he reaches your leader, everyone on the towers dies until the wave is over. Wear him down on the way.
+[*]Ready early? Tell the Master Builder to bring on the next wave.
 [/list]
 
-[h1]Eight factions[/h1]
-[table]
-[tr][th]Leader[/th][th]Faction[/th][th]Advantage[/th][/tr]
-[tr][td]Lord Hagen[/td][td]Paladins[/td][td]Your fighters heal as they fight[/td][/tr]
-[tr][td]Lee[/td][td]Mercenaries[/td][td]More gold for every orc killed[/td][/tr]
-[tr][td]Greg[/td][td]Pirates[/td][td]Fighters sometimes land a brutal blow[/td][/tr]
-[tr][td]Cor Angar[/td][td]Swamp Camp Brotherhood[/td][td]1 in 4 fallen troops returns at once[/td][/tr]
-[tr][td]Pyrokar[/td][td]Fire Mages[/td][td]Mage towers deal more damage[/td][/tr]
-[tr][td]Saturas[/td][td]Water Mages[/td][td]Your troops slowly regain health[/td][/tr]
-[tr][td]Vatras[/td][td]Ice Mages[/td][td]He freezes orcs that get too close[/td][/tr]
-[tr][td]Xardas[/td][td]Necromancers[/td][td]Skeletons rise from your fallen[/td][/tr]
-[/table]
-Warrior leaders also choose between one-handed and two-handed, and between bow and crossbow. Bodyguards step in when your leader is badly hurt.
-
-[h1]Your army[/h1]
+[h2]Eight factions[/h2]
 [list]
-[*][b]Fighters:[/b] Paladin, Mercenary, Pirate and Templar, each with a special ability. Weapon, armor and technique are upgraded separately, from recruit to elite, and you can see the change in what they wear.
-[*][b]Mages:[/b] Fire, Water, Ice and Necromancer. They fight only with spells.
-[*][b]Archers and crossbowmen[/b] with three levels of weapon, plus [b]wargs[/b] and [b]stone golems[/b].
-[*][b]Buildings:[/b] smithy, mages' guild and mine, with upgrades for damage, range, health and gold. Once per wave, the war cry makes your troops immortal for 10 seconds.
+[*]Paladins (Lord Hagen): fighters heal as they fight
+[*]Mercenaries (Lee): more gold per orc
+[*]Pirates (Greg): sometimes a brutal blow
+[*]Swamp Camp (Cor Angar): 1 in 4 fallen returns at once
+[*]Fire Mages (Pyrokar): stronger mage towers
+[*]Water Mages (Saturas): troops slowly heal
+[*]Ice Mages (Vatras): freezes orcs near him
+[*]Necromancers (Xardas): skeletons rise from your fallen
 [/list]
 
-[h1]The orcs[/h1]
+[h2]Troops and orcs[/h2]
 [list]
-[*]Few but tough: never more than six at a time.
-[*]Warriors, shamans, berserkers, armored orcs, and fire and ice shamans. They need different answers.
-[*]Three bosses with their own music and abilities, who call for reinforcements: the [b]High Shaman[/b] (wave 3), the [b]Orc General[/b] (wave 5) and the [b]Orc Warlord[/b] (wave 8).
-[*]Special orcs carry free upgrades on their bodies. Collect dropped weapons and sell them to the blacksmith.
+[*]Paladins, mercenaries, pirates, templars, four kinds of mage, archers, crossbowmen, wargs and golems. Weapon, armor and technique are upgraded separately, and it shows on them.
+[*]Few but tough orcs, never more than six at a time, and three bosses with their own music: High Shaman (wave 3), Orc General (5) and Orc Warlord (8).
+[*]Loot upgrades from special orcs, sell their weapons, and build a smithy, a mages' guild and a mine. Once per wave, the war cry makes your troops immortal for 10 seconds.
+[*]Four difficulties, from Easy, with no time limit, to Gothic, with 30 seconds between waves and much tougher orcs.
 [/list]
 
-[h1]Difficulty[/h1]
-[table]
-[tr][th]Level[/th][th]Time between waves[/th][th]Orcs[/th][/tr]
-[tr][td]Easy[/td][td]No limit, you call each wave[/td][td]Weaker, and more gold[/td][/tr]
-[tr][td]Normal[/td][td]Up to 90 s[/td][td]Standard[/td][/tr]
-[tr][td]Hard[/td][td]Up to 60 s[/td][td]Tougher, a little less gold[/td][/tr]
-[tr][td]Gothic[/td][td]Up to 30 s[/td][td]Much tougher, one more special orc per wave[/td][/tr]
-[/table]
+[h2]Modern or classic graphics[/h2]
+Choose in the video options, under Graphics; it applies the next time you start the game. Modern: shadows, lights and FSR (F11 for settings). Classic: the original look, for older PCs. If the modern ones do not start, hold SHIFT while the game starts. In the same menu: rain, amount of grass and FPS counter. 137 textures are upscaled to as much as 2K.
 
-[h1]Settings and languages[/h1]
+[h2]Before you start[/h2]
 [list]
-[*]In the video options: modern or classic graphics, rain on or off, amount of grass, and an FPS counter.
-[*]137 textures upscaled to as much as 2K.
-[*][b]12 languages:[/b] English, Spanish, German, French, Italian, Polish, Czech, Hungarian, Romanian, Russian, Ukrainian and Simplified Chinese (menus in English). New texts have no voices.
+[*]Requires Night of the Raven and [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3861936370]Tower Defense: Graphics[/url]. Subscribe to both, enable the graphics mod in the launcher and choose [b]Tower Defense[/b].
+[*]12 languages: English, Spanish, German, French, Italian, Polish, Czech, Hungarian, Romanian, Russian, Ukrainian and Simplified Chinese (menus in English). New texts have no voices.
+[*]First version, tested with automatic games but not yet in a full game played by a person. Tell us about any bug in the comments.
 [/list]
-
-[h1]Before you start[/h1]
-[list]
-[*]Requires Gothic II with Night of the Raven. Subscribe, open the launcher, enable [b]Tower Defense: Graphics[/b] and choose [b]Tower Defense[/b].
-[*]First version. It was tested with whole games played automatically, but not yet in a full game played by a person. If something breaks or feels unfair, please tell us in the comments.
-[*]Full guide with every price and number (in Spanish) and source code: https://github.com/Davidvx98/gothic2-tower-defense
-[/list]
-
-[h1]Credits[/h1]
-[list]
-[*]Creator, idea and direction: David Poza Salgado. Co-authors: Claude and Codex.
-[*]Made with the help of AI: code, map, menu and ending pictures, music score, upscaled textures and translations.
-[*]Gothic II, its engine, models and sounds, and the ship and music of the credits: Piranha Bytes and the owners of Gothic.
-[*]Fonts: Lato and Noto Sans SC (OFL). Upscaling: Real-ESRGAN.
-[/list]
-Free, unofficial and non-commercial.
