@@ -1,0 +1,76 @@
+[b]Elige facción, contrata tropas y mantén vivo a tu líder durante ocho oleadas de orcos.[/b]
+
+Una defensa de torres hecha dentro de Gothic II: La Noche del Cuervo, con sus personajes, armas, magia y monstruos. Tiene mapa, música, menú y final propios. Se abre como un juego aparte en el launcher y no toca tu campaña.
+
+[h1]Cómo se juega[/h1]
+[list]
+[*]Eres un espectro inmortal. Das las órdenes y puedes tomar el control de cualquier luchador del camino.
+[*][b]Dos zonas:[/b] tu base, para comprar y mejorar, y el campo de batalla, con un camino con curvas, 12 torres y la cueva de los orcos. La Runa de viaje de tu inventario te lleva de una a otra.
+[*][b]En el camino:[/b] luchadores cuerpo a cuerpo y criaturas. [b]En las torres:[/b] arqueros, ballesteros y magos.
+[*]Las tropas que caen vuelven gratis al acabar la oleada. Tu líder no: si cae, pierdes.
+[*]¿Listo antes de tiempo? Dile al maestro de obras que venga la siguiente oleada.
+[*][b]El duelo:[/b] el último orco de cada oleada es su jefe. Si llega hasta tu líder, mueren todos los de las torres hasta que acabe la oleada. Desgástalo por el camino.
+[/list]
+
+[h1]Ocho facciones[/h1]
+[table]
+[tr][th]Líder[/th][th]Facción[/th][th]Ventaja[/th][/tr]
+[tr][td]Lord Hagen[/td][td]Paladines[/td][td]Tus luchadores se curan mientras pelean[/td][/tr]
+[tr][td]Lee[/td][td]Mercenarios[/td][td]Más oro por cada orco muerto[/td][/tr]
+[tr][td]Greg[/td][td]Piratas[/td][td]Tus luchadores dan a veces un golpe brutal[/td][/tr]
+[tr][td]Cor Angar[/td][td]Hermandad del pantano[/td][td]1 de cada 4 caídos vuelve al momento[/td][/tr]
+[tr][td]Pyrokar[/td][td]Magos de fuego[/td][td]Tus torres de mago hacen más daño[/td][/tr]
+[tr][td]Saturas[/td][td]Magos de agua[/td][td]Tus tropas se curan poco a poco[/td][/tr]
+[tr][td]Vatras[/td][td]Magos de hielo[/td][td]Congela a los orcos que se le acercan[/td][/tr]
+[tr][td]Xardas[/td][td]Nigromantes[/td][td]De tus caídos se levantan esqueletos[/td][/tr]
+[/table]
+Los líderes guerreros eligen además entre una o dos manos, y entre arco o ballesta. Cuando a tu líder le queda poca vida, salen sus guardaespaldas.
+
+[h1]Tu ejército[/h1]
+[list]
+[*][b]Luchadores:[/b] paladín, mercenario, pirata y templario, cada uno con su habilidad. Arma, armadura y técnica se mejoran por separado, de recluta a élite, y el cambio se ve en lo que llevan puesto.
+[*][b]Magos:[/b] de fuego, de agua, de hielo y nigromante. Solo luchan con hechizos.
+[*][b]Arqueros y ballesteros[/b] con tres niveles de arma, además de [b]huargos[/b] y [b]gólems de piedra[/b].
+[*][b]Edificios:[/b] herrería, gremio de magos y mina, con mejoras de daño, alcance, vida y oro. Una vez por oleada, el grito de guerra hace inmortales a tus tropas durante 10 segundos.
+[/list]
+
+[h1]Los orcos[/h1]
+[list]
+[*]Pocos pero duros: nunca hay más de seis a la vez.
+[*]Guerreros, chamanes, berserkers, acorazados y chamanes de fuego y de hielo. Cada uno pide una respuesta distinta.
+[*]Tres jefes con música y habilidades propias, que piden refuerzos: el [b]Gran chamán[/b] (oleada 3), el [b]General orco[/b] (oleada 5) y el [b]Caudillo[/b] (oleada 8).
+[*]Los orcos especiales llevan mejoras gratis en el cuerpo. Recoge las armas del suelo y véndeselas al herrero.
+[/list]
+
+[h1]Dificultad[/h1]
+[table]
+[tr][th]Nivel[/th][th]Tiempo entre oleadas[/th][th]Orcos[/th][/tr]
+[tr][td]Fácil[/td][td]Sin límite, tú llamas a cada oleada[/td][td]Más débiles, y más oro[/td][/tr]
+[tr][td]Normal[/td][td]Hasta 90 s[/td][td]Normales[/td][/tr]
+[tr][td]Difícil[/td][td]Hasta 60 s[/td][td]Más duros, y algo menos de oro[/td][/tr]
+[tr][td]Gothic[/td][td]Hasta 30 s[/td][td]Mucho más duros, y un especial más por oleada[/td][/tr]
+[/table]
+
+[h1]Ajustes e idiomas[/h1]
+[list]
+[*]En las opciones de visualización: lluvia, cantidad de hierba y contador de FPS.
+[*]137 texturas ampliadas, hasta 2K.
+[*]Funciona con los gráficos clásicos, para PC modestos, o con un renderizador D3D11 del Workshop activado en el launcher.
+[*][b]12 idiomas:[/b] español, inglés, alemán, francés, italiano, polaco, checo, húngaro, rumano, ruso, ucraniano y chino simplificado (con los menús en inglés). Los textos nuevos van sin voz.
+[/list]
+
+[h1]Antes de empezar[/h1]
+[list]
+[*]Necesita Gothic II con La Noche del Cuervo. Suscríbete, abre el launcher y elige [b]Tower Defense[/b].
+[*]Primera versión. Está probada con partidas enteras jugadas de forma automática, pero todavía no en una partida completa jugada por una persona. Si algo falla o te parece injusto, cuéntalo en los comentarios.
+[*]Guía completa, con todos los precios y números, y código fuente: https://github.com/Davidvx98/gothic2-tower-defense
+[/list]
+
+[h1]Créditos[/h1]
+[list]
+[*]Creador, idea y dirección: David Poza Salgado. Coautores: Claude y Codex.
+[*]Hecho con ayuda de IA: código, mapa, imágenes del menú y del final, partitura de la música, texturas ampliadas y traducciones.
+[*]Gothic II, su motor, modelos y sonidos, y el barco y la música de los créditos: Piranha Bytes y los dueños de Gothic.
+[*]Letras: Lato y Noto Sans SC (OFL). Ampliación: Real-ESRGAN.
+[/list]
+Gratuito, no oficial y no comercial.
