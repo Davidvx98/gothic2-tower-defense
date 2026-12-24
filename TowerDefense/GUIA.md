@@ -15,7 +15,7 @@ Todo lo que se puede contratar, qué lleva cada uno, cuánto cuesta y de dónde 
 - **137 texturas ampliadas hasta 2K:** orcos, armaduras, armas, objetos del mapa y suelo.
 - **Lluvia y hierba a tu gusto:** en *Configuración > Visualización* eliges si llueve durante las oleadas y hasta dónde se ve la hierba (del 20 al 300 %; menos, más rápido). *Rendimiento/Calidad* ajusta todo de una vez. Ahí mismo se encienden los **FPS**, que salen debajo del oro.
 - **Doce idiomas:** español, inglés, alemán, francés, italiano, polaco, checo, húngaro, rumano, ruso, ucraniano y chino simplificado (este, con los menús en inglés).
-- **Dos versiones, a elegir en el launcher:** la clásica, con los gráficos originales, para PC modestos; y la bonita, activando además nuestro mod «Tower Defense: Graphics» (GD3D11 17.9.7). Con él, la tecla F11 abre sus ajustes: sombras, luces, antialias y escala de resolución con FSR 1. El trazado de rayos solo está en versiones de prueba de GD3D11, y DLSS no existe para Gothic 2.
+- **Dos aspectos, a elegir en el juego:** en *Configuración > Visualización > Gráficos*, clásicos, para PC modestos, o modernos. Se nota al volver a abrir. Hace falta nuestro mod «Tower Defense: Graphics» (GD3D11 17.9.7), activado en el launcher. En modernos, la tecla F11 abre sus ajustes: sombras, luces, antialias y escala de resolución con FSR 1. Si no arrancan en tu PC, mantén pulsada Mayúsculas al abrir el juego. El trazado de rayos solo está en versiones de prueba de GD3D11, y DLSS no existe para Gothic 2.
 
 **Regla de oro:** en el camino, luchadores y criaturas. En las torres, arqueros, ballesteros y magos. Los que caen vuelven gratis al acabar la oleada, y los demás se curan. Tu líder no: si cae, pierdes.
 

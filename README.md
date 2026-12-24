@@ -1,11 +1,11 @@
 # Tower Defense: Protect your Leader
 
-![Tower Defense](TowerDefense/preview.jpg)
+![Tower Defense](TowerDefense/galeria/1_portada.jpg)
 
 **[English](#english) · [Español](#español) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3862063439)**
 
-![El campo de batalla / The battlefield](capturas/campo.jpg)
-![Una oleada / A wave](capturas/batalla.jpg)
+![El campo de batalla / The battlefield](TowerDefense/galeria/2_campo.jpg)
+![Una oleada / A wave](TowerDefense/galeria/3_batalla.jpg)
 
 ## English
 
@@ -15,9 +15,10 @@ A tower defense made inside Gothic II: Night of the Raven, with its characters, 
 
 ### Classic or modern graphics: you choose
 
-- **Classic:** just this mod. The original look, good for older PCs.
-- **Modern:** subscribe to [Tower Defense: Graphics](https://steamcommunity.com/sharedfiles/filedetails/?id=3861936370) too and enable it in the launcher. It adds modern shadows, lights and anti-aliasing, and FSR for more FPS. Press F11 in the game for its settings.
-- Turn it on or off in the launcher whenever you like. Keep only one D3D11 renderer enabled at a time.
+- This mod requires [Tower Defense: Graphics](https://steamcommunity.com/sharedfiles/filedetails/?id=3861936370). The launcher offers to subscribe you to it. Keep both enabled.
+- In the game, go to the video options and set **Graphics** to **modern** or **classic**. The change applies the next time you start the game.
+- **Modern:** shadows, lights, anti-aliasing, and FSR for more FPS. Press F11 for its settings.
+- **Classic:** the original look, good for older PCs. If the modern graphics do not start on yours, hold SHIFT while the game starts to open it in classic.
 
 ### How it plays
 
@@ -68,13 +69,13 @@ Warrior leaders also choose between one-handed and two-handed, and between bow a
 
 ### Settings and languages
 
-- In the video options: rain on or off, amount of grass, and an FPS counter.
+- In the video options: modern or classic graphics, rain on or off, amount of grass, and an FPS counter.
 - 137 textures upscaled to as much as 2K.
 - **12 languages:** English, Spanish, German, French, Italian, Polish, Czech, Hungarian, Romanian, Russian, Ukrainian and Simplified Chinese (menus in English). New texts have no voices.
 
 ### Before you start
 
-- Requires Gothic II with Night of the Raven. [Subscribe on the Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3862063439), open the launcher and choose **Tower Defense**.
+- Requires Gothic II with Night of the Raven. [Subscribe on the Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3862063439), open the launcher, enable **Tower Defense: Graphics** and choose **Tower Defense**.
 - First version. It was tested with whole games played automatically, but not yet in a full game played by a person. If something breaks or feels unfair, please open an issue or tell us in the Workshop comments.
 - Full guide with every price and number, in Spanish: [GUIA.md](TowerDefense/GUIA.md)
 
@@ -88,7 +89,7 @@ Free, unofficial and non-commercial.
 
 ### This repository
 
-It holds the source, not a ready-to-play package: scripts, map, pictures, translations and the tools that build and test the mod. How to build it, in Spanish: [LEEME.md](LEEME.md). You need Windows, the game, Python with Pillow, and Git Bash. A few scripts are modified versions of the game's own and belong to its owners.
+It holds the source, not a ready-to-play package: scripts, map, pictures, translations and the tools that build and test the mod. How to build it, in Spanish: [LEEME.md](LEEME.md). You need Windows, the game, Python with Pillow, and Git Bash. A few scripts are modified versions of the game's own and belong to its owners. `TowerDefense_Graficos/cargador` is the loader of the graphics mod, under GPL-3.0.
 
 ## Español
 
@@ -98,9 +99,10 @@ Una defensa de torres hecha dentro de Gothic II: La Noche del Cuervo, con sus pe
 
 ### Gráficos clásicos o modernos: tú eliges
 
-- **Clásicos:** solo este mod. El aspecto original, bueno para PC modestos.
-- **Modernos:** suscríbete también a [Tower Defense: Graphics](https://steamcommunity.com/sharedfiles/filedetails/?id=3861936370) y actívalo en el launcher. Añade sombras, luces y antialias modernos, y FSR para ganar FPS. Con F11, dentro del juego, se abren sus ajustes.
-- Actívalo o desactívalo en el launcher cuando quieras. Ten activado solo un renderizador D3D11 a la vez.
+- Este mod necesita [Tower Defense: Graphics](https://steamcommunity.com/sharedfiles/filedetails/?id=3861936370). El launcher te ofrece suscribirte. Deja activados los dos.
+- Dentro del juego, en Configuración > Visualización, pon **Gráficos** en **modernos** o **clásicos**. El cambio se aplica al volver a abrir el juego.
+- **Modernos:** sombras, luces, antialias y FSR para ganar FPS. Con F11 se abren sus ajustes.
+- **Clásicos:** el aspecto original, bueno para PC modestos. Si los modernos no arrancan en el tuyo, mantén pulsada la tecla MAYÚS mientras se abre el juego y entrará en clásicos.
 
 ### Cómo se juega
 
@@ -151,13 +153,13 @@ Los líderes guerreros eligen además entre una o dos manos, y entre arco o ball
 
 ### Ajustes e idiomas
 
-- En las opciones de visualización: lluvia, cantidad de hierba y contador de FPS.
+- En las opciones de visualización: gráficos modernos o clásicos, lluvia, cantidad de hierba y contador de FPS.
 - 137 texturas ampliadas, hasta 2K.
 - **12 idiomas:** español, inglés, alemán, francés, italiano, polaco, checo, húngaro, rumano, ruso, ucraniano y chino simplificado (con los menús en inglés). Los textos nuevos van sin voz.
 
 ### Antes de empezar
 
-- Necesita Gothic II con La Noche del Cuervo. [Suscríbete en el Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3862063439), abre el launcher y elige **Tower Defense**.
+- Necesita Gothic II con La Noche del Cuervo. [Suscríbete en el Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3862063439), abre el launcher, activa **Tower Defense: Graphics** y elige **Tower Defense**.
 - Primera versión. Está probada con partidas enteras jugadas de forma automática, pero todavía no en una partida completa jugada por una persona. Si algo falla o te parece injusto, abre una *issue* o cuéntalo en los comentarios del Workshop.
 - Guía completa, con todos los precios y números: [GUIA.md](TowerDefense/GUIA.md)
 
@@ -171,4 +173,4 @@ Gratuito, no oficial y no comercial.
 
 ### Este repositorio
 
-Aquí está el código, no un paquete listo para jugar: scripts, mapa, imágenes, traducciones y los programas que construyen y prueban el mod. Cómo construirlo: [LEEME.md](LEEME.md). Hace falta Windows, el juego, Python con Pillow, y Git Bash. Algunos scripts son versiones modificadas de los del juego y son de sus dueños.
+Aquí está el código, no un paquete listo para jugar: scripts, mapa, imágenes, traducciones y los programas que construyen y prueban el mod. Cómo construirlo: [LEEME.md](LEEME.md). Hace falta Windows, el juego, Python con Pillow, y Git Bash. Algunos scripts son versiones modificadas de los del juego y son de sus dueños. `TowerDefense_Graficos/cargador` es el cargador del mod de gráficos, con licencia GPL-3.0.

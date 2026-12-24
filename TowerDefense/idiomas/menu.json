@@ -2545,5 +2545,41 @@
   "hu": "Képkocka/másodperc, az arany alatt",
   "ro": "Cadre pe secundă, sub aur",
   "uk": "Кадри за секунду, під золотом"
+ },
+ "Gráficos": {
+  "en": "Graphics",
+  "de": "Grafik",
+  "fr": "Graphismes",
+  "it": "Grafica",
+  "pl": "Grafika",
+  "cs": "Grafika",
+  "hu": "Grafika",
+  "ro": "Grafică",
+  "ru": "Графика",
+  "uk": "Графіка"
+ },
+ "modernos|clásicos": {
+  "en": "modern|classic",
+  "de": "modern|klassisch",
+  "fr": "modernes|classiques",
+  "it": "moderna|classica",
+  "pl": "nowa|klasyczna",
+  "cs": "moderní|klasická",
+  "hu": "modern|klasszikus",
+  "ro": "modernă|clasică",
+  "ru": "новая|старая",
+  "uk": "нова|стара"
+ },
+ "Se aplica al volver a abrir el juego": {
+  "en": "Applies when you restart the game",
+  "de": "Wirkt nach einem Neustart des Spiels",
+  "fr": "S'applique au redémarrage du jeu",
+  "it": "Si applica al riavvio del gioco",
+  "pl": "Działa po ponownym uruchomieniu gry",
+  "cs": "Projeví se po restartu hry",
+  "hu": "A játék újraindítása után lép életbe",
+  "ro": "Se aplică la repornirea jocului",
+  "ru": "Применится после перезапуска игры",
+  "uk": "Набуде чинності після перезапуску гри"
  }
 }

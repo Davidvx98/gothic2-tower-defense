@@ -36,12 +36,12 @@ es = md("es", ("Guía completa, con todos los precios y números, y código fuen
         ("cuéntalo en los comentarios", "abre una *issue* o cuéntalo en los comentarios del Workshop"))
 (Path(sys.argv[1]) / "README.md").write_text(f"""# Tower Defense: Protect your Leader
 
-![Tower Defense](TowerDefense/preview.jpg)
+![Tower Defense](TowerDefense/galeria/1_portada.jpg)
 
 **[English](#english) · [Español](#español) · [Steam Workshop]({STEAM})**
 
-![El campo de batalla / The battlefield](capturas/campo.jpg)
-![Una oleada / A wave](capturas/batalla.jpg)
+![El campo de batalla / The battlefield](TowerDefense/galeria/2_campo.jpg)
+![Una oleada / A wave](TowerDefense/galeria/3_batalla.jpg)
 
 ## English
 
@@ -49,7 +49,7 @@ es = md("es", ("Guía completa, con todos los precios y números, y código fuen
 
 ### This repository
 
-It holds the source, not a ready-to-play package: scripts, map, pictures, translations and the tools that build and test the mod. How to build it, in Spanish: [LEEME.md](LEEME.md). You need Windows, the game, Python with Pillow, and Git Bash. A few scripts are modified versions of the game's own and belong to its owners.
+It holds the source, not a ready-to-play package: scripts, map, pictures, translations and the tools that build and test the mod. How to build it, in Spanish: [LEEME.md](LEEME.md). You need Windows, the game, Python with Pillow, and Git Bash. A few scripts are modified versions of the game's own and belong to its owners. `TowerDefense_Graficos/cargador` is the loader of the graphics mod, under GPL-3.0.
 
 ## Español
 
@@ -57,5 +57,5 @@ It holds the source, not a ready-to-play package: scripts, map, pictures, transl
 
 ### Este repositorio
 
-Aquí está el código, no un paquete listo para jugar: scripts, mapa, imágenes, traducciones y los programas que construyen y prueban el mod. Cómo construirlo: [LEEME.md](LEEME.md). Hace falta Windows, el juego, Python con Pillow, y Git Bash. Algunos scripts son versiones modificadas de los del juego y son de sus dueños.
+Aquí está el código, no un paquete listo para jugar: scripts, mapa, imágenes, traducciones y los programas que construyen y prueban el mod. Cómo construirlo: [LEEME.md](LEEME.md). Hace falta Windows, el juego, Python con Pillow, y Git Bash. Algunos scripts son versiones modificadas de los del juego y son de sus dueños. `TowerDefense_Graficos/cargador` es el cargador del mod de gráficos, con licencia GPL-3.0.
 """, "utf-8", newline="\n")

@@ -4,6 +4,7 @@
 |---|---|
 | `TowerDefense/` | El mod: scripts, mapa, música, texturas, traducciones y el paquete para el Workshop (`Content/`) |
 | `TowerDefense/GUIA.md` | Todo lo que hay en el juego, con precios y números. La genera `guia.py` |
+| `TowerDefense_Graficos/cargador/` | El `ddraw.dll` del mod de gráficos: abre los modernos (GD3D11, que no va aquí) o los clásicos según la opción del menú. GPL-3.0 |
 | `pruebas/` | Herramientas para compilar y probar en una copia del juego |
 
 ## Qué no está aquí

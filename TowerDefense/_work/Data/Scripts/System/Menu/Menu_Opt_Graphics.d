@@ -25,7 +25,9 @@ INSTANCE MENU_OPT_GRAPHICS(C_MENU_DEF)
 					
 	items[11]		= "MENUITEM_GRA_FPS";
 	items[12]		= "MENUITEM_GRA_FPS_CHOICE";
-	items[13]		= "MENUITEM_GRA_BACK";	
+	items[13]		= "MENUITEM_GRA_CLASICO";
+	items[14]		= "MENUITEM_GRA_CLASICO_CHOICE";
+	items[15]		= "MENUITEM_GRA_BACK";
 	
 	flags = flags | MENU_SHOW_INFO;
 };
@@ -247,6 +249,40 @@ instance MENUITEM_GRA_FPS_CHOICE(C_MENU_ITEM_DEF)
 	dimx = MENU_SLIDER_DX;	dimy 		= 	MENU_CHOICE_DY;
 	// Aktionen
 	onChgSetOption													= "tdFps";
+	onChgSetOptionSection 											= "GAME";
+	// Weitere Eigenschaften	
+	flags		= flags & ~IT_SELECTABLE;	
+	flags		= flags  | IT_TXT_CENTER;
+};
+
+
+
+// TOWER DEFENSE: lo lee el ddraw.dll del mod de graficos (TowerDefense_Graficos/cargador) al abrir el juego.
+INSTANCE MENUITEM_GRA_CLASICO(C_MENU_ITEM_DEF)
+{
+	backpic		=	MENU_ITEM_BACK_PIC;
+	text[0]		=	"Gráficos";
+	text[1]		= 	"Se aplica al volver a abrir el juego"; // Kommentar
+	// Position und Dimension	
+	posx		=	1000;	posy		=	MENU_START_Y + MENU_DY*6;
+	dimx		=	3000;	dimy		=	750;
+	// Aktionen
+	onSelAction[0]	= SEL_ACTION_UNDEF;
+	// Weitere Eigenschaften
+	flags			= flags | IT_EFFECTS_NEXT;
+};
+
+instance MENUITEM_GRA_CLASICO_CHOICE(C_MENU_ITEM_DEF)
+{
+	backPic		=	MENU_CHOICE_BACK_PIC;
+	type		=	MENU_ITEM_CHOICEBOX;		
+	text[0]		= 	"modernos|clásicos";
+	fontName	=   MENU_FONT_SMALL;
+	// Position und Dimension	
+	posx		= 5000;		posy		=	MENU_START_Y + MENU_DY*6 + MENU_CHOICE_YPLUS;
+	dimx = MENU_SLIDER_DX;	dimy 		= 	MENU_CHOICE_DY;
+	// Aktionen
+	onChgSetOption													= "tdClasico";
 	onChgSetOptionSection 											= "GAME";
 	// Weitere Eigenschaften	
 	flags		= flags & ~IT_SELECTABLE;	

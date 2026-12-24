@@ -4,9 +4,10 @@ A tower defense made inside Gothic II: Night of the Raven, with its characters, 
 
 [h1]Classic or modern graphics: you choose[/h1]
 [list]
-[*][b]Classic:[/b] just this mod. The original look, good for older PCs.
-[*][b]Modern:[/b] subscribe to [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3861936370]Tower Defense: Graphics[/url] too and enable it in the launcher. It adds modern shadows, lights and anti-aliasing, and FSR for more FPS. Press F11 in the game for its settings.
-[*]Turn it on or off in the launcher whenever you like. Keep only one D3D11 renderer enabled at a time.
+[*]This mod requires [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3861936370]Tower Defense: Graphics[/url]. The launcher offers to subscribe you to it. Keep both enabled.
+[*]In the game, go to the video options and set [b]Graphics[/b] to [b]modern[/b] or [b]classic[/b]. The change applies the next time you start the game.
+[*][b]Modern:[/b] shadows, lights, anti-aliasing, and FSR for more FPS. Press F11 for its settings.
+[*][b]Classic:[/b] the original look, good for older PCs. If the modern graphics do not start on yours, hold SHIFT while the game starts to open it in classic.
 [/list]
 
 [h1]How it plays[/h1]
@@ -60,14 +61,14 @@ Warrior leaders also choose between one-handed and two-handed, and between bow a
 
 [h1]Settings and languages[/h1]
 [list]
-[*]In the video options: rain on or off, amount of grass, and an FPS counter.
+[*]In the video options: modern or classic graphics, rain on or off, amount of grass, and an FPS counter.
 [*]137 textures upscaled to as much as 2K.
 [*][b]12 languages:[/b] English, Spanish, German, French, Italian, Polish, Czech, Hungarian, Romanian, Russian, Ukrainian and Simplified Chinese (menus in English). New texts have no voices.
 [/list]
 
 [h1]Before you start[/h1]
 [list]
-[*]Requires Gothic II with Night of the Raven. Subscribe, open the launcher and choose [b]Tower Defense[/b].
+[*]Requires Gothic II with Night of the Raven. Subscribe, open the launcher, enable [b]Tower Defense: Graphics[/b] and choose [b]Tower Defense[/b].
 [*]First version. It was tested with whole games played automatically, but not yet in a full game played by a person. If something breaks or feels unfair, please tell us in the comments.
 [*]Full guide with every price and number (in Spanish) and source code: https://github.com/Davidvx98/gothic2-tower-defense
 [/list]

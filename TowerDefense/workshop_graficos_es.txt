@@ -1,0 +1,15 @@
+[b]Gráficos modernos para [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3862063439]Tower Defense[/url], que necesita este mod. También funciona con el juego normal.[/b]
+
+[list]
+[*]GD3D11 17.9.7: sombras, luces y antialias modernos, y escala de resolución con FSR 1. Con [b]F11[/b], dentro del juego, se abren sus ajustes.
+[*][b]En Tower Defense eliges tú:[/b] en Configuración > Visualización, pon Gráficos en modernos o clásicos. Se aplica al volver a abrir el juego. Deja este mod activado en los dos casos.
+[*]Si no arranca en tu PC, mantén pulsada la tecla [b]MAYÚS[/b] mientras se abre el juego y entrará con los gráficos clásicos.
+[*]Ten activado solo un renderizador D3D11 a la vez.
+[/list]
+
+[h1]Créditos y licencia[/h1]
+[list]
+[*]GD3D11, de ataulien, BonneCW, Kirides, SaiyansKing y colaboradores. Código abierto, GPL-3.0. Copia no oficial; sus archivos no están modificados. Código fuente: https://github.com/kirides/GD3D11/tree/v17.9.7
+[*]Solo añadimos un cargador pequeño (ddraw.dll) que elige entre modernos y clásicos. También es GPL-3.0; su código va incluido, en System/GD3D11, y en https://github.com/Davidvx98/gothic2-tower-defense
+[*]Incluye HBAO+ de NVIDIA GameWorks.
+[/list]
