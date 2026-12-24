@@ -286,6 +286,7 @@ func void TD_VigilarTramo ()
 // cambios de estado se hacen por ahi.
 func void ZS_TD_Fuera ()
 {
+	self.flags = NPC_FLAG_IMMORTAL;		// los hechizos de zona llegan hasta el limbo: si muere, nadie quita la vida al jugador ni atiende la M
 };
 
 func int ZS_TD_Fuera_Loop ()
@@ -316,7 +317,7 @@ func int ZS_TD_Fuera_Loop ()
 			TD_Vistiendo = FALSE;
 			AI_RemoveWeapon (hero);		// para poner las runas en las teclas ha tenido que sacarlas
 		};
-		if (TD_Terminado) || (TD_PideSoltar)
+		if ((TD_Terminado) || (TD_PideSoltar)) && (TD_Vistiendo == FALSE)		// antes, el reloj volveria a 0 y no acabaria nunca de vestirse
 		{
 			TD_SoltarControl ();
 			Npc_SetStateTime (self, 0);
@@ -351,6 +352,7 @@ func void ZS_TD_Fuera_End ()
 
 func void ZS_TD_Vuelta ()
 {
+	self.flags = 0;
 	self.start_aistate = ZS_TD_Aliado;
 	Npc_ChangeAttribute (self, ATR_HITPOINTS, TD_ControlVida - self.attribute[ATR_HITPOINTS]);	// si se le acabo, muere
 };
@@ -400,6 +402,7 @@ func void TD_TomarControl (var C_Npc tropa)
 		Npc_ClearAIQueue (tropa);
 	};
 	B_ClearPerceptions (tropa);
+	tropa.flags = NPC_FLAG_IMMORTAL;
 	tropa.start_aistate = ZS_TD_Fuera;
 	AI_Teleport (tropa, "TD_LIMBO");
 	TD_Aviso (ConcatStrings ("Ahora llevas a: ", tropa.name));

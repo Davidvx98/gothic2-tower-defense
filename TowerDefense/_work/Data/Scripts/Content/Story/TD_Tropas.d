@@ -667,6 +667,7 @@ func void TD_HablarTropa ()
 	DIA_TD_Mejorar.npc		= Hlp_GetInstanceID (self);
 	DIA_TD_CurarTropa.npc	= Hlp_GetInstanceID (self);
 	DIA_TD_AdiosTropa.npc	= Hlp_GetInstanceID (self);
+	self.flags = NPC_FLAG_IMMORTAL;		// si muere hablando, el dialogo no se cierra nunca; TD_VentajaTropa se lo quita al volver a su puesto
 	B_AssessTalk ();
 };
 

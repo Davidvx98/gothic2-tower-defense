@@ -201,6 +201,19 @@ func void TD_Marcador ()
 	TD_Pintar (texto, 1, 93);
 };
 
+// Direcciones de Gothic2.exe 2.6, y numeros en coma flotante.
+const int TD_DIR_SALE		= 9153744;		// 0x8BACD0: a cuantos cm aparecen los personajes; detras, a cuantos se duermen
+const int TD_DIR_DUERME		= 9153748;
+const int TD_DIR_CIELO		= 10071180;		// 0x99AC8C: el cielo que se esta pintando
+const int TD_CIELO_LLUEVE	= 1704;			// 0x6A8: en que momento del dia empieza a llover, y detras, en cual acaba
+const int TD_4500			= 1166843904;
+const int TD_12000			= 1178304512;
+const int TD_12500			= 1178816512;
+const int TD_LLUEVE_DESDE	= -1003552768;	// -700.0
+const int TD_LLUEVE_HASTA	= 1175539712;	// 9300.0
+const int TD_2				= 1073741824;
+const int TD_3				= 1077936128;
+
 // ---------- Musica ----------
 // En las oleadas atardece: para el motor ya es "de noche", calla la musica del mapa (System/Music/TD_Musica.d) y
 // suenan nuestros temas. Un sonido no se puede cortar, asi que van en partes de 10 s y el cambio espera a la siguiente.
@@ -208,6 +221,24 @@ const int TD_SEG_PARTE			= 10;
 var int		TD_Tema;		// 0 calma, 1 oleada, 2 chaman, 3 general, 4 Caudillo
 var int		TD_Parte;		// 1 a 8
 var int		TD_QuedaParte;	// segundos
+
+// La hora se escribe en el reloj del motor (0xAB0884, la partida, +0x114): 250000.0 por hora, en coma flotante. Wld_SetTime
+// ademas reinicia la IA de todos los NPC, y el que estaba hablando con el jugador se iba con el dialogo a medias: el motor
+// dejaba la camara clavada y no volvia a abrir ninguno.
+const int TD_DIR_PARTIDA	= 11208836;
+const int TD_RELOJ			= 276;
+const int TD_LAS_10			= 1243125376;
+const int TD_LAS_18_35		= 1250805651;
+const int TD_LAS_19_15		= 1251138984;
+
+func void TD_PonerHora (var int hora)
+{
+	if (TD_Leer (TD_DIR_SALE) != TD_12000)
+	{
+		return;		// no es el Gothic2.exe de siempre
+	};
+	TD_Escribir (TD_Leer (TD_Leer (TD_DIR_PARTIDA) + TD_RELOJ), hora);
+};
 
 func void TD_Musica ()
 {
@@ -223,15 +254,14 @@ func void TD_Musica ()
 
 	if (tema != TD_Tema)
 	{
-		// Cambiar la hora reinicia la IA de todos los NPC: solo entre oleadas, nunca en mitad de una pelea.
 		if (tema == 0)
 		{
-			Wld_SetTime (10, 0);
+			TD_PonerHora (TD_LAS_10);
 		}
 		else if (TD_Tema == 0)
 		{
-			if (TD_Oleada == 3) || (TD_Oleada == 5) || (TD_Oleada == TD_OLEADAS)	{	Wld_SetTime (19, 15);	}	// las de jefe, mas oscuras
-			else																	{	Wld_SetTime (18, 35);	};
+			if (TD_Oleada == 3) || (TD_Oleada == 5) || (TD_Oleada == TD_OLEADAS)	{	TD_PonerHora (TD_LAS_19_15);	}	// las de jefe, mas oscuras
+			else																	{	TD_PonerHora (TD_LAS_18_35);	};
 		};
 		if (tema > 1)
 		{
@@ -316,19 +346,6 @@ func void TD_PrepararOleada ()
 	CreateInvItems (hero, ItMi_Gold, ((TD_ORO_BASE + (TD_ORO_POR_OLEADA * TD_Oleada)) * TD_PctOro) / 100 + TD_OroMina ());
 	TD_Aviso ("Llega una oleada: compra al maestro de obras");
 };
-
-// Direcciones de Gothic2.exe 2.6, y numeros en coma flotante.
-const int TD_DIR_SALE		= 9153744;		// 0x8BACD0: a cuantos cm aparecen los personajes; detras, a cuantos se duermen
-const int TD_DIR_DUERME		= 9153748;
-const int TD_DIR_CIELO		= 10071180;		// 0x99AC8C: el cielo que se esta pintando
-const int TD_CIELO_LLUEVE	= 1704;			// 0x6A8: en que momento del dia empieza a llover, y detras, en cual acaba
-const int TD_4500			= 1166843904;
-const int TD_12000			= 1178304512;
-const int TD_12500			= 1178816512;
-const int TD_LLUEVE_DESDE	= -1003552768;	// -700.0
-const int TD_LLUEVE_HASTA	= 1175539712;	// 9300.0
-const int TD_2				= 1073741824;
-const int TD_3				= 1077936128;
 
 // El motor duerme a los personajes que estan a mas de 50 m del jugador, y desde la base los orcos quedan a 90: se pararian.
 func void TD_AmpliarMundo ()

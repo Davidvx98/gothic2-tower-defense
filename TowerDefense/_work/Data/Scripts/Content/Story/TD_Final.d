@@ -187,6 +187,10 @@ func void TD_Creditos ()
 // Una vez por segundo desde que acaba la partida.
 func void TD_TickFinal ()
 {
+	if (InfoManager_HasFinished () == FALSE)
+	{
+		return;		// el motor no abre documentos con un dialogo abierto, y sin documento TD_Fondo cierra el juego
+	};
 	TD_Espera = TD_Espera - 1;
 	if (TD_Espera > 0) && ((TD_FinPaso == 0) || (TD_Documento () != 0))		// si no hay documento, lo ha cerrado el jugador
 	{

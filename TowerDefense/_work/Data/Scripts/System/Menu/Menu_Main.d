@@ -12,7 +12,8 @@ INSTANCE MENU_MAIN(C_MENU_DEF)
 	items[2]		= "MENUITEM_MAIN_NEWGAME";
 	items[3]		= "MENUITEM_MAIN_PARTIDAS";
 	items[4]		= "MENUITEM_MAIN_OPTIONS";
-	items[5]		= "MENUITEM_MAIN_TITULO";
+	items[5]		= "MENUITEM_MAIN_EXIT";
+	items[6]		= "MENUITEM_MAIN_TITULO";
 	
 	defaultOutGame	= 2;	// empezar partida
 	defaultInGame	= 3;	// guardar / cargar
@@ -141,6 +142,22 @@ instance MENUITEM_MAIN_OPTIONS(C_MENU_ITEM_DEF)
 };
 
 
+// SALIR: este menu es tambien el de pausa
+INSTANCE MENUITEM_MAIN_EXIT(C_MENU_ITEM_DEF) 
+{
+	backpic		= MENU_ITEM_BACK_PIC;
+	text[0]		= "Salir del juego";
+	text[1]		= "Salir del mundo de Gothic II";  // Kommentar
+	
+	// Positionen  und Dimensionen
+	posx		= 0;		posy		= MENU_MAIN_Y + MENU_MAIN_DY*3;	
+	dimx		= 8100;		dimy		=  750;
+	// Aktionen
+	onSelAction[0]	= SEL_ACTION_STARTMENU;
+	onSelAction_S[0]= "MENU_LEAVE_GAME";
+	// Weitere Eigenschaften
+	flags			= flags | IT_TXT_CENTER;
+};
 
 
 //

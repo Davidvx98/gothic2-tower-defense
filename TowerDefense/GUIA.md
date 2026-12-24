@@ -10,7 +10,7 @@ Todo lo que se puede contratar, qué lleva cada uno, cuánto cuesta y de dónde 
 - **Ocho clases de tropa** mejorables, arqueros, ballesteros, huargos y gólems. Puedes tomar el control de un luchador del camino.
 - **Botín:** mejoras y oro extra de los minijefes, y armas de orco que se cambian por oro.
 - **Música propia:** cinco temas con los instrumentos del juego.
-- **Menú propio** de tres opciones: Empezar partida, Guardar / Cargar y Configuración.
+- **Menú propio** de cuatro opciones: Empezar partida, Guardar / Cargar, Configuración y Salir del juego. Es también el de pausa (Esc).
 - **Final propio:** pantalla de victoria o de derrota y, si ganas, los créditos sobre el barco del final del juego y con su música. Intro o la tecla de acción los pasa, y Esc también.
 - **137 texturas ampliadas hasta 2K:** orcos, armaduras, armas, objetos del mapa y suelo.
 - **Lluvia y hierba a tu gusto:** en *Configuración > Visualización* eliges si llueve durante las oleadas y hasta dónde se ve la hierba (del 20 al 300 %; menos, más rápido). *Rendimiento/Calidad* ajusta todo de una vez. Ahí mismo se encienden los **FPS**, que salen debajo del oro.

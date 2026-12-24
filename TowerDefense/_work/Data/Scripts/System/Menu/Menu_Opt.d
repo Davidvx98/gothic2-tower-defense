@@ -15,8 +15,7 @@ INSTANCE MENU_OPTIONS(C_MENU_DEF)
 	items[6]	= "MENUITEM_OPT_AUDIO";
 	items[7]	= "MENUITEM_OPT_CONTROLS";
 	items[8]	= "MENUITEM_OPT_GAME";
-	items[9]	= "MENUITEM_MAIN_EXIT";
-	items[10]	= "MENUITEM_OPT_BACK";
+	items[9]	= "MENUITEM_OPT_BACK";
 	
 	defaultOutGame	= 0;	// PERFORMANCE-SETTINGS
 	defaultInGame	= 0;	// PERFORMANCE-SETTINGS
@@ -218,21 +217,6 @@ func int Update_PerfOptions()
 //
 
 
-INSTANCE MENUITEM_MAIN_EXIT(C_MENU_ITEM_DEF) 
-{
-	backpic		= MENU_ITEM_BACK_PIC;
-	text[0]		= "Salir del juego";
-	text[1]		= "Salir del mundo de Gothic II";  // Kommentar
-	
-	// Positionen  und Dimensionen
-	posx		= 0;		posy		= MENU_OPT_START_Y + MENU_OPT_DY*7 + 350;	
-	dimx		= 8100;		dimy		=  750;
-	// Aktionen
-	onSelAction[0]	= SEL_ACTION_STARTMENU;
-	onSelAction_S[0]= "MENU_LEAVE_GAME";
-	// Weitere Eigenschaften
-	flags			= flags | IT_TXT_CENTER;
-};
 
 
 

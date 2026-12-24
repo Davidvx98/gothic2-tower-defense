@@ -184,10 +184,11 @@ func void TD_Grito ()
 	};
 };
 
-// Al jugador no, que perderia el mando; ni al lider, ni a las criaturas, que no tienen la animacion.
+// Al jugador no, que perderia el mando; ni al que habla con el, que dejaria el dialogo a medias; ni al lider, ni a las
+// criaturas, que no tienen la animacion.
 func void TD_Helar (var C_Npc npc)
 {
-	if (Npc_IsPlayer (npc)) || (npc.guild > GIL_SEPERATOR_HUM) || (Hlp_GetInstanceID (npc) == Hlp_GetInstanceID (TD_Guardian)) || (C_NpcIsDown (npc))
+	if (Npc_IsPlayer (npc)) || (npc.aivar[AIV_INVINCIBLE]) || (npc.guild > GIL_SEPERATOR_HUM) || (Hlp_GetInstanceID (npc) == Hlp_GetInstanceID (TD_Guardian)) || (C_NpcIsDown (npc))
 	{
 		return;
 	};

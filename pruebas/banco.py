@@ -1,7 +1,9 @@
 """python -I banco.py <copia> [faccion 1-8: empieza directo]: banco de pruebas. Prepara la copia para obedecer numeros sin cerrar el juego (orden "banco N" de rapido.py).
 
 1 oro   2 torres y luchadores   3 que empiece la oleada   4 mata a los orcos   5 mata a los luchadores   6 el jefe, junto al lider
-7 dice donde esta el jugador y como va todo   8 herreria, gremio y mina   9 al jefe le quedan 300   10+n la proxima oleada es la n   28 ganar   29 perder   30+n a un sitio"""
+7 dice donde esta el jugador y como va todo   8 herreria, gremio y mina   9 al jefe le quedan 300   10+n la proxima oleada es la n   28 ganar   29 perder   30+n a un sitio
+Dialogos y control: 60, 61 y 62 hablar con el paladin, el mercenario o el pirata   63 con el maestro   64 como pulsar M   65 quita 300 de vida al jugador
+66 acaba la oleada   67 tomar el control del paladin. Nada de esto debe dejar la camara clavada: 60 y 3; 60 y 66; 60 y 29; 67 y 64 seguidos"""
 import os, pathlib, sys
 S = pathlib.Path(sys.argv[1]) / "_work/Data/Scripts/Content/Story"
 SITIOS = "TD_PLAZA TD_CAMPO TD_CUEVA_BOCA TD_TORRE_09 TD_TORRE_07 TD_GUARDIA_03 TD_NUCLEO TD_HERRERO TD_INVESTIGADOR TD_MINERO TD_CAMINO_12 TD_CAMINO_11 TD_TORRE_04 TD_CAMINO_07".split()
@@ -49,6 +51,16 @@ func void TD_Banco ()
 		s = TD_BancoY (s, " pal1 ", TD_Existe (TD_Paladin1)); s = TD_BancoY (s, "/", TD_Vive (TD_Paladin1)); s = TD_BancoY (s, " pir1 ", TD_Existe (TD_Pirata1)); s = TD_BancoY (s, "/", TD_Vive (TD_Pirata1));
 		TD_BancoDi (s, 68);
 	};
+	if (n >= 60) && (n <= 62)		// hablar: 60 paladin1, 61 mercenario1, 62 pirata1
+	{
+		var int quien; quien = TD_Paladin1; if (n == 61) { quien = TD_Mercenario1; }; if (n == 62) { quien = TD_Pirata1; };
+		var C_Npc tr; tr = Hlp_GetNpc (quien); tr.aivar[AIV_NpcStartedTalk] = TRUE; Npc_SendSinglePerc (hero, tr, PERC_ASSESSTALK);
+	};
+	if (n == 63) { var C_Npc ma; ma = Hlp_GetNpc (TD_Maestro); ma.aivar[AIV_NpcStartedTalk] = TRUE; Npc_SendSinglePerc (hero, ma, PERC_ASSESSTALK); };
+	if (n == 64) { TD_PideSoltar = TRUE; };
+	if (n == 65) { Npc_ChangeAttribute (hero, ATR_HITPOINTS, -300); };
+	if (n == 66) { TD_PorSalir = 0; TD_Refuerzos = 0; TD_BancoMata (TD_Orco1, 16); TD_Vivos = 0; };
+	if (n == 67) { jefe = Hlp_GetNpc (TD_Paladin1); TD_TomarControl (jefe); };
 	if (n == 8) { DIA_TD_Construir_Herreria (); DIA_TD_Construir_Gremio (); DIA_TD_Construir_Mina (); };
 	if (n > 10) && (n < 20) { TD_Oleada = n - 11; TD_PorSalir = 0; TD_Refuerzos = 0; TD_BancoMata (TD_Orco1, 16); TD_Vivos = 0; TD_Preparando = FALSE; };
 """ + "".join(f'	if (n == {30 + i}) {{ AI_Teleport (hero, "{w}"); }};\n' for i, w in enumerate(SITIOS)) + """	self = Hlp_GetNpc (yo);

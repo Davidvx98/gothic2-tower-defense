@@ -484,7 +484,8 @@ func void TD_MatarTorres (var int primera, var int cuantas)
 	if (TD_Existe (primera))
 	{
 		var C_Npc npc;	npc = Hlp_GetNpc (primera);
-		if (Npc_IsDead (npc) == FALSE)
+		// ponytail: el mago que este hablando con el jugador se libra; matarlo dejaria el dialogo a medias
+		if (Npc_IsDead (npc) == FALSE) && (npc.aivar[AIV_INVINCIBLE] == FALSE)
 		{
 			npc.flags = 0;		// el grito de guerra no los salva
 			Npc_ChangeAttribute (npc, ATR_HITPOINTS, -npc.attribute[ATR_HITPOINTS_MAX]);

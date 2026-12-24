@@ -84,7 +84,7 @@ o = ["# Guía del Tower Defense de Gothic 2\n",
      "- **Ocho clases de tropa** mejorables, arqueros, ballesteros, huargos y gólems. Puedes tomar el control de un luchador del camino.\n"
      "- **Botín:** mejoras y oro extra de los minijefes, y armas de orco que se cambian por oro.\n"
      "- **Música propia:** cinco temas con los instrumentos del juego.\n"
-     "- **Menú propio** de tres opciones: Empezar partida, Guardar / Cargar y Configuración.\n"
+     "- **Menú propio** de cuatro opciones: Empezar partida, Guardar / Cargar, Configuración y Salir del juego. Es también el de pausa (Esc).\n"
      "- **Final propio:** pantalla de victoria o de derrota y, si ganas, los créditos sobre el barco del final del juego y con su música. Intro o la tecla de acción los pasa, y Esc también.\n"
      f"- **{len(list((RAIZ / '_work/Data/Textures/hd').glob('*.TEX')))} texturas ampliadas hasta 2K:** orcos, armaduras, armas, objetos del mapa y suelo.\n"
      "- **Lluvia y hierba a tu gusto:** en *Configuración > Visualización* eliges si llueve durante las oleadas y hasta dónde se ve la hierba (del 20 al 300 %; menos, más rápido). "
