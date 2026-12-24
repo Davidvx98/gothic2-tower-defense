@@ -1,0 +1,37 @@
+// TOWER DEFENSE: banda sonora propia. Cada tema son 8 partes de 10 s que TowerDefense.d encadena.
+INSTANCE TD_Tambores	(C_SFX_DEF)	{	file = "TD_Tambores.wav";	vol = 110;	};
+INSTANCE TD_Oleada_1	(C_SFX_DEF)	{	file = "TD_Oleada_1.wav";	vol = 90;	};
+INSTANCE TD_Oleada_2	(C_SFX_DEF)	{	file = "TD_Oleada_2.wav";	vol = 90;	};
+INSTANCE TD_Oleada_3	(C_SFX_DEF)	{	file = "TD_Oleada_3.wav";	vol = 90;	};
+INSTANCE TD_Oleada_4	(C_SFX_DEF)	{	file = "TD_Oleada_4.wav";	vol = 90;	};
+INSTANCE TD_Oleada_5	(C_SFX_DEF)	{	file = "TD_Oleada_5.wav";	vol = 90;	};
+INSTANCE TD_Oleada_6	(C_SFX_DEF)	{	file = "TD_Oleada_6.wav";	vol = 90;	};
+INSTANCE TD_Oleada_7	(C_SFX_DEF)	{	file = "TD_Oleada_7.wav";	vol = 90;	};
+INSTANCE TD_Oleada_8	(C_SFX_DEF)	{	file = "TD_Oleada_8.wav";	vol = 90;	};
+INSTANCE TD_Chaman_1	(C_SFX_DEF)	{	file = "TD_Chaman_1.wav";	vol = 90;	};
+INSTANCE TD_Chaman_2	(C_SFX_DEF)	{	file = "TD_Chaman_2.wav";	vol = 90;	};
+INSTANCE TD_Chaman_3	(C_SFX_DEF)	{	file = "TD_Chaman_3.wav";	vol = 90;	};
+INSTANCE TD_Chaman_4	(C_SFX_DEF)	{	file = "TD_Chaman_4.wav";	vol = 90;	};
+INSTANCE TD_Chaman_5	(C_SFX_DEF)	{	file = "TD_Chaman_5.wav";	vol = 90;	};
+INSTANCE TD_Chaman_6	(C_SFX_DEF)	{	file = "TD_Chaman_6.wav";	vol = 90;	};
+INSTANCE TD_Chaman_7	(C_SFX_DEF)	{	file = "TD_Chaman_7.wav";	vol = 90;	};
+INSTANCE TD_Chaman_8	(C_SFX_DEF)	{	file = "TD_Chaman_8.wav";	vol = 90;	};
+INSTANCE TD_General_1	(C_SFX_DEF)	{	file = "TD_General_1.wav";	vol = 90;	};
+INSTANCE TD_General_2	(C_SFX_DEF)	{	file = "TD_General_2.wav";	vol = 90;	};
+INSTANCE TD_General_3	(C_SFX_DEF)	{	file = "TD_General_3.wav";	vol = 90;	};
+INSTANCE TD_General_4	(C_SFX_DEF)	{	file = "TD_General_4.wav";	vol = 90;	};
+INSTANCE TD_General_5	(C_SFX_DEF)	{	file = "TD_General_5.wav";	vol = 90;	};
+INSTANCE TD_General_6	(C_SFX_DEF)	{	file = "TD_General_6.wav";	vol = 90;	};
+INSTANCE TD_General_7	(C_SFX_DEF)	{	file = "TD_General_7.wav";	vol = 90;	};
+INSTANCE TD_General_8	(C_SFX_DEF)	{	file = "TD_General_8.wav";	vol = 90;	};
+INSTANCE TD_Caudillo_1	(C_SFX_DEF)	{	file = "TD_Caudillo_1.wav";	vol = 90;	};
+INSTANCE TD_Caudillo_2	(C_SFX_DEF)	{	file = "TD_Caudillo_2.wav";	vol = 90;	};
+INSTANCE TD_Caudillo_3	(C_SFX_DEF)	{	file = "TD_Caudillo_3.wav";	vol = 90;	};
+INSTANCE TD_Caudillo_4	(C_SFX_DEF)	{	file = "TD_Caudillo_4.wav";	vol = 90;	};
+INSTANCE TD_Caudillo_5	(C_SFX_DEF)	{	file = "TD_Caudillo_5.wav";	vol = 90;	};
+INSTANCE TD_Caudillo_6	(C_SFX_DEF)	{	file = "TD_Caudillo_6.wav";	vol = 90;	};
+INSTANCE TD_Caudillo_7	(C_SFX_DEF)	{	file = "TD_Caudillo_7.wav";	vol = 90;	};
+INSTANCE TD_Caudillo_8	(C_SFX_DEF)	{	file = "TD_Caudillo_8.wav";	vol = 90;	};
+// El final (TD_Final.d): un golpe del propio juego, y la musica de sus creditos (pantallas.py la saca de su video).
+INSTANCE TD_Victoria	(C_SFX_DEF)	{	file = "chapter_01.wav";	vol = 120;	};
+INSTANCE TD_Creditos	(C_SFX_DEF)	{	file = "TD_Creditos.wav";	vol = 110;	};

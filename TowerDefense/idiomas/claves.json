@@ -1,0 +1,948 @@
+[
+ {
+  "es": "Arquero"
+ },
+ {
+  "es": "Ballestero"
+ },
+ {
+  "es": "Huargo aliado"
+ },
+ {
+  "es": "Golem aliado"
+ },
+ {
+  "es": "Esqueleto aliado"
+ },
+ {
+  "es": "No tienes suficiente oro"
+ },
+ {
+  "es": " de oro)",
+  "nota": "va tras un precio: \"Curar (60 de oro)\""
+ },
+ {
+  "es": "Hasta aqui llega su tramo",
+  "nota": "no puede salir de su tramo de camino"
+ },
+ {
+  "es": "Tu luchador ha caido"
+ },
+ {
+  "es": "Suelta antes al que llevas (M)",
+  "nota": "M es la tecla"
+ },
+ {
+  "es": "Ahora llevas a: ",
+  "nota": "+ nombre de la tropa que controla el jugador"
+ },
+ {
+  "es": "M, parado: volver a ser un espectro",
+  "nota": "pulsa M estando quieto para dejar de controlar a la tropa"
+ },
+ {
+  "es": "Herrero"
+ },
+ {
+  "es": "Mago investigador"
+ },
+ {
+  "es": "Minero"
+ },
+ {
+  "es": "Mina: mas oro en cada oleada, nivel ",
+  "nota": "+ nivel + precio"
+ },
+ {
+  "es": "Gremio de magos: tecnica hasta nivel "
+ },
+ {
+  "es": "Herreria: arma y armadura hasta nivel "
+ },
+ {
+  "es": "Tus tropas ya pueden llevar mejores armas"
+ },
+ {
+  "es": "Tus tropas ya pueden aprender mas"
+ },
+ {
+  "es": "La mina da mas oro desde la proxima oleada"
+ },
+ {
+  "es": "Quiero construir."
+ },
+ {
+  "es": "Curar al lider"
+ },
+ {
+  "es": "Cura del todo a ",
+  "nota": "antes del nombre del lider y el precio"
+ },
+ {
+  "es": " esta como nuevo",
+  "nota": "tras el nombre del lider: \"Lord Hagen esta como nuevo\" (curado)"
+ },
+ {
+  "es": "Mas vida y fuerza"
+ },
+ {
+  "es": "Mas vida y fuerza: lider y tropas nuevas"
+ },
+ {
+  "es": " es mas fuerte",
+  "nota": "tras el nombre del lider"
+ },
+ {
+  "es": "Mas dano"
+ },
+ {
+  "es": "Mas dano: arqueros y magos"
+ },
+ {
+  "es": "Los proximos orcos sufriran mas dano"
+ },
+ {
+  "es": "Mas alcance"
+ },
+ {
+  "es": "Mas alcance: arqueros y magos"
+ },
+ {
+  "es": "Las torres llegan mas lejos"
+ },
+ {
+  "es": "Oro por oleada"
+ },
+ {
+  "es": "Oro que saca la mina en cada oleada: ",
+  "nota": "+ cantidad"
+ },
+ {
+  "es": "Lord Hagen"
+ },
+ {
+  "es": "Lee"
+ },
+ {
+  "es": "Greg"
+ },
+ {
+  "es": "Cor Angar"
+ },
+ {
+  "es": "Pyrokar"
+ },
+ {
+  "es": "Saturas"
+ },
+ {
+  "es": "Vatras"
+ },
+ {
+  "es": "Xardas"
+ },
+ {
+  "es": "Demonio de Xardas"
+ },
+ {
+  "es": ": Innos, protegeme!",
+  "nota": "grito de Lord Hagen"
+ },
+ {
+  "es": ": ahora vais a ver como pelea un general!",
+  "nota": "grito de Lee"
+ },
+ {
+  "es": ": toda la polvora, muchachos!",
+  "nota": "grito de Greg, pirata"
+ },
+ {
+  "es": ": el trance endurece mi piel!",
+  "nota": "grito de Cor Angar"
+ },
+ {
+  "es": ": ven a mi, siervo de Beliar!",
+  "nota": "grito de Xardas al invocar un demonio"
+ },
+ {
+  "es": ": sentid todo mi poder!",
+  "nota": "grito de los demas magos"
+ },
+ {
+  "es": "Guardaespaldas"
+ },
+ {
+  "es": " llama a sus guardaespaldas",
+  "nota": "tras el nombre del lider"
+ },
+ {
+  "es": "Todos con ",
+  "nota": "antes del nombre del lider: \"Todos con Lord Hagen\" (a defenderlo)"
+ },
+ {
+  "es": "Se acabo el grito de guerra"
+ },
+ {
+  "es": "Tropas inmortales: ",
+  "nota": "+ segundos que quedan"
+ },
+ {
+  "es": "Grito de guerra: 10 s de tropas inmortales, una vez por oleada"
+ },
+ {
+  "es": "Tu lider pelea con espada a dos manos"
+ },
+ {
+  "es": "Tu lider pelea con espada a una mano"
+ },
+ {
+  "es": "Nigromantes (Xardas): de tus caidos se levantan esqueletos"
+ },
+ {
+  "es": "Magos de hielo (Vatras): congela a los orcos que se le acercan"
+ },
+ {
+  "es": "Magos de agua (Saturas): tus tropas se curan poco a poco"
+ },
+ {
+  "es": "Magos de fuego (Pyrokar): tus torres de mago hacen mas dano"
+ },
+ {
+  "es": "Hermandad del pantano (Cor Angar): 1 de cada 4 caidos vuelve al momento"
+ },
+ {
+  "es": "Piratas (Greg): tus luchadores dan a veces un golpe brutal"
+ },
+ {
+  "es": "Mercenarios (Lee): mas oro por cada orco muerto"
+ },
+ {
+  "es": "Paladines (Lord Hagen): tus luchadores se curan mientras pelean"
+ },
+ {
+  "es": "Elige una de las 8 facciones: baja para verlas todas"
+ },
+ {
+  "es": "Berserker orco"
+ },
+ {
+  "es": "Orco acorazado"
+ },
+ {
+  "es": "Chaman de fuego"
+ },
+ {
+  "es": "Chaman de hielo"
+ },
+ {
+  "es": "Caudillo orco"
+ },
+ {
+  "es": "Gran chaman"
+ },
+ {
+  "es": "General orco"
+ },
+ {
+  "es": "Guerrero orco"
+ },
+ {
+  "es": ": entra en furia",
+  "nota": "tras el nombre de un orco"
+ },
+ {
+  "es": "Paladin"
+ },
+ {
+  "es": "Mercenario"
+ },
+ {
+  "es": "Pirata"
+ },
+ {
+  "es": "Templario"
+ },
+ {
+  "es": "Mago de fuego"
+ },
+ {
+  "es": "Mago de agua"
+ },
+ {
+  "es": "Mago de hielo"
+ },
+ {
+  "es": "Nigromante"
+ },
+ {
+  "es": "Usalo en una esquina del camino."
+ },
+ {
+  "es": "Contrato de arquero"
+ },
+ {
+  "es": "Usalo junto a una base de torre."
+ },
+ {
+  "es": "Sobre otro arquero, le sube el nivel (maximo 3)."
+ },
+ {
+  "es": "Contrato de ballestero"
+ },
+ {
+  "es": "Sobre otro ballestero, le sube el nivel (maximo 3)."
+ },
+ {
+  "es": "Collar de huargo",
+  "nota": "objeto que trae un huargo aliado"
+ },
+ {
+  "es": "Corazon de golem",
+  "nota": "objeto que trae un golem aliado"
+ },
+ {
+  "es": "Acercate a una esquina del camino"
+ },
+ {
+  "es": "Un aliado mas en el camino"
+ },
+ {
+  "es": "Acercate a una base de torre"
+ },
+ {
+  "es": "Esa base ya esta ocupada"
+ },
+ {
+  "es": "Ya tiene el nivel maximo"
+ },
+ {
+  "es": "Torre mejorada"
+ },
+ {
+  "es": "Va hacia la torre"
+ },
+ {
+  "es": "Los magos van en las torres"
+ },
+ {
+  "es": "Contratar luchadores y magos."
+ },
+ {
+  "es": " (tu faccion)",
+  "nota": "tras el nombre de una clase"
+ },
+ {
+  "es": "Magos (torre)"
+ },
+ {
+  "es": "Luchadores (camino)"
+ },
+ {
+  "es": ": paraliza",
+  "nota": "tras el nombre de una clase, lo que la distingue"
+ },
+ {
+  "es": ": tajos a dos a la vez",
+  "nota": "tras el nombre de una clase, lo que la distingue"
+ },
+ {
+  "es": ": fuerza y furia",
+  "nota": "tras el nombre de una clase, lo que la distingue"
+ },
+ {
+  "es": ": aguanta y se cura",
+  "nota": "tras el nombre de una clase, lo que la distingue"
+ },
+ {
+  "es": ": muerte y un esqueleto",
+  "nota": "tras el nombre de una clase, lo que la distingue"
+ },
+ {
+  "es": ": congela",
+  "nota": "tras el nombre de una clase, lo que la distingue"
+ },
+ {
+  "es": ": rayos que saltan",
+  "nota": "tras el nombre de una clase, lo que la distingue"
+ },
+ {
+  "es": ": quema y lluvia de fuego",
+  "nota": "tras el nombre de una clase, lo que la distingue"
+ },
+ {
+  "es": "Elite"
+ },
+ {
+  "es": "Veterano"
+ },
+ {
+  "es": "Recluta"
+ },
+ {
+  "es": "Usa el contrato donde lo quieras",
+  "nota": "colocalo donde quieras a la tropa"
+ },
+ {
+  "es": " (ya al maximo)",
+  "nota": "tras \"El arma\""
+ },
+ {
+  "es": " (hace falta ",
+  "nota": "ver \" nivel \""
+ },
+ {
+  "es": " nivel ",
+  "nota": "\" (hace falta \" + \"la herreria\" + \" nivel \" + 1 + \")\""
+ },
+ {
+  "es": " a nivel ",
+  "nota": "\"El arma\" + \" a nivel \" + 2 + \" (40 de oro)\""
+ },
+ {
+  "es": "La tecnica",
+  "nota": "como El arma; destreza y habilidades"
+ },
+ {
+  "es": "el gremio",
+  "nota": "en \" (hace falta el gremio nivel 1)\""
+ },
+ {
+  "es": "La armadura",
+  "nota": "como El arma"
+ },
+ {
+  "es": "la herreria",
+  "nota": "en \" (hace falta la herreria nivel 1)\""
+ },
+ {
+  "es": "El arma",
+  "nota": "opcion \"mejorar el arma\": El arma a nivel 2 (40 de oro)"
+ },
+ {
+  "es": "El poder",
+  "nota": "como El arma, para magos: poder de sus hechizos"
+ },
+ {
+  "es": "Todavia no se puede"
+ },
+ {
+  "es": "Tomar el control"
+ },
+ {
+  "es": "Mejorar..."
+ },
+ {
+  "es": "Curar",
+  "nota": "+ precio"
+ },
+ {
+  "es": "Maestro de obras",
+  "nota": "personaje que vende tropas y edificios"
+ },
+ {
+  "es": "Arqueros, ballesteros, huargos y golems."
+ },
+ {
+  "es": "Que venga la siguiente oleada."
+ },
+ {
+  "es": "Gothic: 30 s, un especial mas por oleada y orcos mucho mas duros"
+ },
+ {
+  "es": "Dificil: 60 s, orcos mas duros y algo menos de oro"
+ },
+ {
+  "es": "Normal: 90 s para prepararte entre oleadas"
+ },
+ {
+  "es": "Facil: sin prisa (tu llamas a cada oleada), orcos debiles y mas oro"
+ },
+ {
+  "es": "Facil"
+ },
+ {
+  "es": "Normal"
+ },
+ {
+  "es": "Dificil"
+ },
+ {
+  "es": "Gothic",
+  "nota": "nombre de la dificultad maxima: no se traduce"
+ },
+ {
+  "es": "Chaman invocador",
+  "nota": "orco que invoca las oleadas"
+ },
+ {
+  "es": "Oleada ",
+  "nota": "\"Oleada 3 de 8 - Normal\""
+ },
+ {
+  "es": " de ",
+  "nota": "\"Oleada 3 de 8\": puede ser \" / \""
+ },
+ {
+  "es": "Orcos: "
+ },
+ {
+  "es": "Oro: "
+ },
+ {
+  "es": "Cuando estes listo, dile al maestro que venga la oleada"
+ },
+ {
+  "es": "La oleada empieza en ",
+  "nota": "+ segundos + \" s\""
+ },
+ {
+  "es": "Espiritu: inmortal"
+ },
+ {
+  "es": "Vida  ",
+  "nota": "\"Vida  640 / 800\" (dos espacios al final)"
+ },
+ {
+  "es": "Mana  ",
+  "nota": "\"Mana  50 / 100\" (dos espacios al final)"
+ },
+ {
+  "es": "Llega una oleada: compra al maestro de obras"
+ },
+ {
+  "es": "Contrato",
+  "nota": "documento con el que se contrata a una tropa; se compone \"Contrato: Paladin (recluta)\""
+ },
+ {
+  "es": "Armas",
+  "nota": "texto original del juego: usa el termino oficial de Gothic 2 si lo conoces"
+ },
+ {
+  "es": "Armadura",
+  "nota": "texto original del juego: usa el termino oficial de Gothic 2 si lo conoces"
+ },
+ {
+  "es": "Magia",
+  "nota": "texto original del juego: usa el termino oficial de Gothic 2 si lo conoces"
+ },
+ {
+  "es": "Artefactos",
+  "nota": "texto original del juego: usa el termino oficial de Gothic 2 si lo conoces"
+ },
+ {
+  "es": "Comida",
+  "nota": "texto original del juego: usa el termino oficial de Gothic 2 si lo conoces"
+ },
+ {
+  "es": "Pociones",
+  "nota": "texto original del juego: usa el termino oficial de Gothic 2 si lo conoces"
+ },
+ {
+  "es": "Escritos",
+  "nota": "texto original del juego: usa el termino oficial de Gothic 2 si lo conoces"
+ },
+ {
+  "es": "Varios",
+  "nota": "texto original del juego: usa el termino oficial de Gothic 2 si lo conoces"
+ },
+ {
+  "es": "De una mano",
+  "nota": "talento: armas de una mano"
+ },
+ {
+  "es": "Mandoble",
+  "nota": "talento: armas de dos manos"
+ },
+ {
+  "es": "Ballesta",
+  "nota": "texto original del juego: usa el termino oficial de Gothic 2 si lo conoces"
+ },
+ {
+  "es": "FIN",
+  "nota": "opcion que termina un dialogo"
+ },
+ {
+  "es": "ATRÁS",
+  "nota": "opcion que vuelve atras en un dialogo"
+ },
+ {
+  "es": "(Comerciar)",
+  "nota": "texto original del juego: usa el termino oficial de Gothic 2 si lo conoces"
+ },
+ {
+  "es": "Oro:",
+  "nota": "texto original del juego: usa el termino oficial de Gothic 2 si lo conoces"
+ },
+ {
+  "es": "No tienes oro suficiente como para comprar este objeto.",
+  "nota": "texto original del juego: usa el termino oficial de Gothic 2 si lo conoces"
+ },
+ {
+  "es": "Valor:",
+  "nota": "texto original del juego: usa el termino oficial de Gothic 2 si lo conoces"
+ },
+ {
+  "es": "Círculo:",
+  "nota": "circulo de magia"
+ },
+ {
+  "es": "Coste de maná:",
+  "nota": "texto original del juego: usa el termino oficial de Gothic 2 si lo conoces"
+ },
+ {
+  "es": "Costes de maná (máx.):",
+  "nota": "texto original del juego: usa el termino oficial de Gothic 2 si lo conoces"
+ },
+ {
+  "es": "Maná necesario:",
+  "nota": "texto original del juego: usa el termino oficial de Gothic 2 si lo conoces"
+ },
+ {
+  "es": "Fuerza necesaria:",
+  "nota": "texto original del juego: usa el termino oficial de Gothic 2 si lo conoces"
+ },
+ {
+  "es": "Destreza necesaria:",
+  "nota": "texto original del juego: usa el termino oficial de Gothic 2 si lo conoces"
+ },
+ {
+  "es": "Daño de arma",
+  "nota": "texto original del juego: usa el termino oficial de Gothic 2 si lo conoces"
+ },
+ {
+  "es": "Daño de flecha",
+  "nota": "texto original del juego: usa el termino oficial de Gothic 2 si lo conoces"
+ },
+ {
+  "es": "Daño de fuego",
+  "nota": "texto original del juego: usa el termino oficial de Gothic 2 si lo conoces"
+ },
+ {
+  "es": "Daño de magia",
+  "nota": "texto original del juego: usa el termino oficial de Gothic 2 si lo conoces"
+ },
+ {
+  "es": "Daño",
+  "nota": "texto original del juego: usa el termino oficial de Gothic 2 si lo conoces"
+ },
+ {
+  "es": "Protección contra arma:",
+  "nota": "texto original del juego: usa el termino oficial de Gothic 2 si lo conoces"
+ },
+ {
+  "es": "Protección contra flechas:",
+  "nota": "texto original del juego: usa el termino oficial de Gothic 2 si lo conoces"
+ },
+ {
+  "es": "Protección contra fuego:",
+  "nota": "texto original del juego: usa el termino oficial de Gothic 2 si lo conoces"
+ },
+ {
+  "es": "Protección contra la magia:",
+  "nota": "texto original del juego: usa el termino oficial de Gothic 2 si lo conoces"
+ },
+ {
+  "es": "Arma de una mano",
+  "nota": "texto original del juego: usa el termino oficial de Gothic 2 si lo conoces"
+ },
+ {
+  "es": "Arma de dos manos",
+  "nota": "texto original del juego: usa el termino oficial de Gothic 2 si lo conoces"
+ },
+ {
+  "es": "Curación:",
+  "nota": "texto original del juego: usa el termino oficial de Gothic 2 si lo conoces"
+ },
+ {
+  "es": "Talento de una mano - Bonificación",
+  "nota": "texto original del juego: usa el termino oficial de Gothic 2 si lo conoces"
+ },
+ {
+  "es": "Talento de dos manos - Bonificación",
+  "nota": "texto original del juego: usa el termino oficial de Gothic 2 si lo conoces"
+ },
+ {
+  "es": "Aceptar",
+  "nota": "texto original del juego: usa el termino oficial de Gothic 2 si lo conoces"
+ },
+ {
+  "es": "Rechazar",
+  "nota": "texto original del juego: usa el termino oficial de Gothic 2 si lo conoces"
+ },
+ {
+  "es": "Atrás",
+  "nota": "boton de la ventana de comercio"
+ },
+ {
+  "es": "Oro",
+  "nota": "el objeto, monedas de oro"
+ },
+ {
+  "es": "Runa",
+  "nota": "texto original del juego: usa el termino oficial de Gothic 2 si lo conoces"
+ },
+ {
+  "es": "Curación pequeña",
+  "nota": "texto original del juego: usa el termino oficial de Gothic 2 si lo conoces"
+ },
+ {
+  "es": "Curación mediana",
+  "nota": "texto original del juego: usa el termino oficial de Gothic 2 si lo conoces"
+ },
+ {
+  "es": "Curación grande",
+  "nota": "texto original del juego: usa el termino oficial de Gothic 2 si lo conoces"
+ },
+ {
+  "es": "Espada ancha basta",
+  "nota": "texto original del juego: usa el termino oficial de Gothic 2 si lo conoces"
+ },
+ {
+  "es": "Mandoble de paladín",
+  "nota": "texto original del juego: usa el termino oficial de Gothic 2 si lo conoces"
+ },
+ {
+  "es": "Ejecutora sagrada",
+  "nota": "nombre de un mandoble sagrado de paladin (original aleman: Heiliger Vollstrecker)"
+ },
+ {
+  "es": "Mandoble basto",
+  "nota": "texto original del juego: usa el termino oficial de Gothic 2 si lo conoces"
+ },
+ {
+  "es": "Hacha de batalla",
+  "nota": "texto original del juego: usa el termino oficial de Gothic 2 si lo conoces"
+ },
+ {
+  "es": "Sajadora de dragones",
+  "nota": "texto original del juego: usa el termino oficial de Gothic 2 si lo conoces"
+ },
+ {
+  "es": "Machete viejo",
+  "nota": "texto original del juego: usa el termino oficial de Gothic 2 si lo conoces"
+ },
+ {
+  "es": "Machete",
+  "nota": "texto original del juego: usa el termino oficial de Gothic 2 si lo conoces"
+ },
+ {
+  "es": "El Bastardo",
+  "nota": "nombre propio de una espada"
+ },
+ {
+  "es": "Mandoble herrumbroso",
+  "nota": "texto original del juego: usa el termino oficial de Gothic 2 si lo conoces"
+ },
+ {
+  "es": "Poder rúnico",
+  "nota": "texto original del juego: usa el termino oficial de Gothic 2 si lo conoces"
+ },
+ {
+  "es": "Mandoble pesado",
+  "nota": "texto original del juego: usa el termino oficial de Gothic 2 si lo conoces"
+ },
+ {
+  "es": "Armadura pesada de milicia",
+  "nota": "texto original del juego: usa el termino oficial de Gothic 2 si lo conoces"
+ },
+ {
+  "es": "Armadura de caballero",
+  "nota": "texto original del juego: usa el termino oficial de Gothic 2 si lo conoces"
+ },
+ {
+  "es": "Armadura de paladín",
+  "nota": "texto original del juego: usa el termino oficial de Gothic 2 si lo conoces"
+ },
+ {
+  "es": "Armadura intermedia de mercenario",
+  "nota": "texto original del juego: usa el termino oficial de Gothic 2 si lo conoces"
+ },
+ {
+  "es": "Armadura intermedia de cazador de dragones",
+  "nota": "texto original del juego: usa el termino oficial de Gothic 2 si lo conoces"
+ },
+ {
+  "es": "Armadura pesada de cazador de dragones",
+  "nota": "texto original del juego: usa el termino oficial de Gothic 2 si lo conoces"
+ },
+ {
+  "es": "Ropa de pirata",
+  "nota": "texto original del juego: usa el termino oficial de Gothic 2 si lo conoces"
+ },
+ {
+  "es": "Armadura de pirata",
+  "nota": "texto original del juego: usa el termino oficial de Gothic 2 si lo conoces"
+ },
+ {
+  "es": "Ropa de capitán",
+  "nota": "texto original del juego: usa el termino oficial de Gothic 2 si lo conoces"
+ },
+ {
+  "es": "Túnica de Lester",
+  "nota": "texto original del juego: usa el termino oficial de Gothic 2 si lo conoces"
+ },
+ {
+  "es": "Armadura de placas de reptador",
+  "nota": "texto original del juego: usa el termino oficial de Gothic 2 si lo conoces"
+ },
+ {
+  "es": "Armadura de Cor Angar",
+  "nota": "texto original del juego: usa el termino oficial de Gothic 2 si lo conoces"
+ },
+ {
+  "es": "Mejora de arma"
+ },
+ {
+  "es": "Mejora de armadura"
+ },
+ {
+  "es": "Mejora de tecnica"
+ },
+ {
+  "es": "Habla con una tropa y elige Mejorar: sale gratis."
+ },
+ {
+  "es": "O usala junto a un arquero o un ballestero."
+ },
+ {
+  "es": "Aqui no hay a quien mejorar"
+ },
+ {
+  "es": " (gratis, con tu mejora)",
+  "nota": "\"El arma a nivel 2\" + esto"
+ },
+ {
+  "es": "Lleva mejoras: registra su cuerpo",
+  "nota": "aviso al morir un minijefe"
+ },
+ {
+  "es": "Trato hecho"
+ },
+ {
+  "es": "Hacha pesada orca",
+  "nota": "texto original del juego: usa el termino oficial de Gothic 2 si lo conoces"
+ },
+ {
+  "es": "Hacha brutal orca",
+  "nota": "texto original del juego: usa el termino oficial de Gothic 2 si lo conoces"
+ },
+ {
+  "es": "Espada de guerra orca",
+  "nota": "texto original del juego: usa el termino oficial de Gothic 2 si lo conoces"
+ },
+ {
+  "es": "Hacha de guerra",
+  "nota": "texto original del juego: usa el termino oficial de Gothic 2 si lo conoces"
+ },
+ {
+  "es": "Chaman orco"
+ },
+ {
+  "es": ": llama refuerzos",
+  "nota": "nombre de un jefe + esto"
+ },
+ {
+  "es": " de vida",
+  "nota": "numero + esto + \" (200 de oro)\""
+ },
+ {
+  "es": ", una sola vez",
+  "nota": "\"Cura del todo a Lord Hagen\" + esto + \" (1000 de oro)\""
+ },
+ {
+  "es": "_titulo",
+  "nota": "titulo del mod en el launcher: \"Tower Defense: Protege al lider\" (corto)"
+ },
+ {
+  "es": "_descripcion",
+  "nota": "una frase para el launcher: \"Elige faccion, contrata tropas y defiende a tu lider de ocho oleadas de orcos.\""
+ },
+ {
+  "es": "Runa de viaje",
+  "nota": "objeto del inventario; lleva de un mapa al otro"
+ },
+ {
+  "es": "De la base al campo de batalla, y de vuelta."
+ },
+ {
+  "es": "Duelo de jefes: caen las torres",
+  "nota": "aviso en grande; el jefe de la oleada ha llegado hasta el lider y mueren los que estan en las torres"
+ },
+ {
+  "es": "Arma de un caido",
+  "nota": "objeto: un arma recogida de una tropa propia muerta"
+ },
+ {
+  "es": "El herrero la cambia por oro."
+ },
+ {
+  "es": "No caben mas de esos",
+  "nota": "ya hay 8 tropas de ese tipo en el camino"
+ },
+ {
+  "es": "Cambiar armas recogidas por oro"
+ },
+ {
+  "es": "VICTORIA",
+  "nota": "titulo a toda pantalla al ganar"
+ },
+ {
+  "es": "TU LIDER HA SOBREVIVIDO"
+ },
+ {
+  "es": "DERROTA",
+  "nota": "titulo a toda pantalla al perder"
+ },
+ {
+  "es": "TU LIDER HA CAIDO"
+ },
+ {
+  "es": "Creador del mod",
+  "nota": "desde aqui, titulos de los creditos finales; en chino van en ingles, que no caben mas caracteres"
+ },
+ {
+  "es": "Coautores"
+ },
+ {
+  "es": "Idea, reglas y direccion"
+ },
+ {
+  "es": "Pruebas de juego"
+ },
+ {
+  "es": "Programacion"
+ },
+ {
+  "es": "Mapa, luces y decorado"
+ },
+ {
+  "es": "Tropas, orcos y equilibrio"
+ },
+ {
+  "es": "Menus, letra e interfaz"
+ },
+ {
+  "es": "Traducciones"
+ },
+ {
+  "es": "Musica de las oleadas"
+ },
+ {
+  "es": "Imagenes de menu, carga y final"
+ },
+ {
+  "es": "Texturas ampliadas"
+ },
+ {
+  "es": "Juego original, motor, modelos y sonidos"
+ },
+ {
+  "es": "Barco y musica de estos creditos"
+ },
+ {
+  "es": "Letras"
+ },
+ {
+  "es": "Gracias por jugar"
+ }
+]
